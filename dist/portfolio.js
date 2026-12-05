@@ -13,7 +13,7 @@ const projects = {
       ],
       [
         "From an image to a diagnosis suggestion",
-        "The crop classifier predicts a disease class from a leaf image. The project evaluation covered 21 classes and reported 95.34% accuracy. A Grad-CAM overlay highlights image regions that influenced the prediction."
+        "The crop classifier predicts a disease class from a leaf image. The project evaluation covered 21 classes and reported 95.34% validation accuracy. A Grad-CAM overlay highlights image regions that influenced the prediction."
       ],
       [
         "What sits behind the interface",
@@ -61,7 +61,7 @@ const projects = {
     ]
   },
   "coco": {
-    "name": "COCO",
+    "name": "dFreshy (COCO)",
     "category": "Full-stack project · Food delivery",
     "lead": "A food-delivery application project built around a coconut retail concept.",
     "sections": [
